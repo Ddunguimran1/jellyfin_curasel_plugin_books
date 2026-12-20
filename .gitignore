@@ -1,0 +1,8 @@
+node_modules/
+ui/dist/
+plugin/bin/
+plugin/obj/
+*.local
+.env*
+!.env.example
+.claude/settings.local.json
